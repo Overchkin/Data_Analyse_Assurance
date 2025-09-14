@@ -1,0 +1,109 @@
+# =========================
+# Python / Packages
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+.conda/
+pip-wheel-metadata/
+
+# Gestionnaires/outil de conf
+.poetry/
+pipenv/
+Pipfile.lock
+poetry.lock
+
+# =========================
+# Jupyter / Notebooks
+# =========================
+.ipynb_checkpoints/
+.profile
+# Sorties exportées
+*.nbconvert.ipynb
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/
+.history/
+.idea/
+*.code-workspace
+
+# =========================
+# Tests / Qualité
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.tox/
+
+# =========================
+# Logs / Temp
+# =========================
+*.log
+logs/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Données & artefacts (adapter selon besoin)
+# =========================
+# Dossier principal de données (brutes + intermédiaires)
+data/
+datasets/
+raw/
+interim/
+processed/
+
+# Fichiers de données courants
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.json
+*.xml
+*.zip
+*.gz
+*.bz2
+*.7z
+
+# Modèles / résultats lourds
+models/
+checkpoints/
+outputs/
+reports/
+figures/
+artifacts/
+
+# Secrets / configs locales
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# =========================
+# Exceptions utiles (garde de petits exemples)
+# =========================
+!data/samples/
+!datasets/samples/
+!data/samples/*.csv
+!datasets/samples/*.csv
